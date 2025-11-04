@@ -1,2 +1,5 @@
-# random-fact-2025-11-04T06-22-19.852Z-473random-fact-2025-11-04T06-22-19.852Z-473
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+The cross bow was invented by the Chinese and records of its usage goes back to as far as the Three Kingdom Period (220 a.d.-280 a.d.).
+
+*Generated on 2025-11-04T06:22:21.310Z*
